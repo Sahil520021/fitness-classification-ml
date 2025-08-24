@@ -268,13 +268,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Sahil Mehra** - ML Engineer & Data Scientist
 
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **LinkedIn**: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- **Portfolio**: [Your Portfolio](https://yourportfolio.com)
-
+- **LinkedIn**:https://www.linkedin.com/in/sahil-mehra-a93549258/
+  
 ## 🙏 **Acknowledgments**
 
-- Dataset source: [Fitness Classification Dataset](link-to-dataset)
+- Dataset source: [Fitness Classification Dataset]
 - ML community for best practices and libraries
 - FastAPI team for the excellent web framework
 
