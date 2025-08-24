@@ -1,0 +1,17 @@
+feature,importance
+cat__smokes_1,2.078914651353391
+num__bmi,2.0494835352658396
+num__weight_kg,1.4962154533029963
+num__activity_index,1.1456045277612321
+num__nutrition_quality,0.8862111386783469
+cat__gender_M,0.7122765932142607
+num__height_cm,0.697024259603959
+num__age,0.666176621880605
+num__sleep_hours,0.39732234751899903
+cat__age_group_elderly,0.23631171883124413
+cat__age_group_young,0.16802710762520978
+cat__age_group_adult,0.13536381682699952
+cat__age_group_senior,0.12769978248343788
+num__pulse_pressure_proxy,0.07997338174860841
+num__blood_pressure,0.0580050588240827
+num__heart_rate,0.05271450778374469

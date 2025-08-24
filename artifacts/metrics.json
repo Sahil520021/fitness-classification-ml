@@ -1,0 +1,65 @@
+{
+  "model_info": {
+    "best_model": "logistic_regression",
+    "best_cv_score": 0.8476302083333334,
+    "best_threshold": 0.5300000000000002
+  },
+  "validation_metrics": {
+    "threshold": 0.5300000000000002,
+    "f1_macro": 0.7883093858326057,
+    "balanced_accuracy": 0.784375,
+    "roc_auc": 0.8476302083333334
+  },
+  "test_metrics": {
+    "roc_auc": 0.8477083333333333,
+    "f1_macro": 0.7610337304916932,
+    "balanced_accuracy": 0.7552083333333334,
+    "pr_auc": 0.7876595552346862,
+    "brier_score": 0.1536823382593438,
+    "best_threshold": 0.5300000000000002
+  },
+  "classification_report": {
+    "0.0": {
+      "precision": 0.7849056603773585,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.8237623762376237,
+      "support": 240.0
+    },
+    "1.0": {
+      "precision": 0.762962962962963,
+      "recall": 0.64375,
+      "f1-score": 0.6983050847457627,
+      "support": 160.0
+    },
+    "accuracy": 0.7775,
+    "macro avg": {
+      "precision": 0.7739343116701607,
+      "recall": 0.7552083333333334,
+      "f1-score": 0.7610337304916932,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 0.7761285814116003,
+      "recall": 0.7775,
+      "f1-score": 0.7735794596408794,
+      "support": 400.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      208,
+      32
+    ],
+    [
+      57,
+      103
+    ]
+  ],
+  "prevalence": 0.4,
+  "data_info": {
+    "train_samples": 1200,
+    "val_samples": 400,
+    "test_samples": 400,
+    "total_features": 16
+  }
+}
